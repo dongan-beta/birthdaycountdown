@@ -32,6 +32,18 @@ The same idea runs as a [friends advent calendar](https://birthdaycountdown.me/f
 
 ![A friends advent calendar](screenshots/ph-3.png)
 
+## Group birthday card
+
+For a team, class or big friend group, start a [group birthday card](https://birthdaycountdown.me/group-birthday-card): everyone signs one link with a sticker, a short message and an optional doodle, up to 150 people. Nobody can read the other messages, and on the birthday each signature becomes a candle that opens its message.
+
+## Birthday quiz
+
+Make a ["how well do you know me" birthday quiz](https://birthdaycountdown.me/birthday-quiz) from 30 ready questions in about two minutes. Each friend gets one try, a score and a spot on the leaderboard.
+
+## Birthday colors
+
+Look up the [birthday color](https://birthdaycountdown.me/birthday-color) for any date: 366 named shades with hex codes, the month's birthstone and birth flower, and two colors that pair with it.
+
 ## FAQ
 
 - **Is it free?** Yes. There is no paid plan.
@@ -43,6 +55,9 @@ The same idea runs as a [friends advent calendar](https://birthdaycountdown.me/f
 
 - Website: https://birthdaycountdown.me/
 - Virtual birthday cake: https://birthdaycountdown.me/virtual-birthday-cake
+- Group birthday card: https://birthdaycountdown.me/group-birthday-card
+- Birthday quiz: https://birthdaycountdown.me/birthday-quiz
+- Birthday colors: https://birthdaycountdown.me/birthday-color
 - How many days until my birthday: https://birthdaycountdown.me/how-many-days-until-my-birthday
 - Privacy: https://birthdaycountdown.me/privacy
 
