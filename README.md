@@ -32,6 +32,10 @@ The same idea runs as a [friends advent calendar](https://birthdaycountdown.me/f
 
 ![A friends advent calendar](screenshots/ph-3.png)
 
+## Advent With Friends for birthdays
+
+[Advent With Friends for birthdays](https://birthdaycountdown.me/advent-with-friends-for-birthdays) compares the December tradition with a birthday countdown you can start in any month. Friends fill each day with notes and doodles leading up to the birthday.
+
 ## Group birthday card
 
 For a team, class or big friend group, start a [group birthday card](https://birthdaycountdown.me/group-birthday-card): everyone signs one link with a sticker, a short message and an optional doodle, up to 150 people. Nobody can read the other messages, and on the birthday each signature becomes a candle that opens its message.
